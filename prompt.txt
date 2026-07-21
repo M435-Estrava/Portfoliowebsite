@@ -1,0 +1,140 @@
+Act as a Junior Network Specialist.
+
+Create a modern, responsive, one-page portfolio website using HTML, CSS, and JavaScript using Vue.
+
+## My Information
+
+Name:
+Jun Rev Gesite
+
+Introduction:
+"I am Jun Rev Gesite, a second-year BSIT student with a strong focus on full-stack web development. I am passionate about crafting high-quality digital experiences and actively refine my skills in languages like C++, PHP, and modern frameworks like Nuxt. My goal is to leverage my technical foundation and continuous learning to contribute as a professional software developer."
+
+About Me:
+"Hi, I'm Jun Rev Gesite—a dedicated BSIT student and aspiring software developer. I love bridging the gap between design and functionality by building efficient, modern websites and mastering new programming technologies. I am constantly building, debugging, and growing my technical toolkit."
+
+Contact:
+- Phone: 09537788484
+- Email: junrevgesite3@gmail.com
+
+## Website Sections
+(Background color should not be same as the body background color)
+- Hero
+- About
+- Skills
+- Projects
+- Contact
+- Footer
+
+## Hero Section
+Include:
+- My name
+- Short introduction
+- "View Projects" button
+- "Contact Me" button
+- Profile image placeholder
+
+## About Section
+Include:
+- Personal introduction
+- Education
+- Location
+- Career goal
+
+## Skills Section
+Display skills in attractive cards.
+
+Skills:
+- Firewall Configuration
+- Communication
+- Hardware Management
+- Python
+- Cloud Infrastructure
+- Monitoring & Troubleshooting
+
+## Projects Section
+Create three sample project cards.
+
+Each card should contain:
+- Project image placeholder
+- Project title
+- Short description
+- Technologies used
+- GitHub button
+- Live Demo button
+
+## Contact Section
+Include:
+- Contact information
+- Contact form
+- Social media icons (GitHub, Facebook, LinkedIn)
+
+## Footer
+Include:
+- Copyright
+- Quick navigation links
+- "Built with HTML, CSS & JavaScript"
+
+## Design Requirements
+
+- Modern and minimal
+- Clean and professional
+- Fully responsive
+- Sticky navigation bar
+- Mobile-friendly navigation menu
+- Smooth scrolling
+- Dark mode toggle
+- Scroll-to-top button
+- Soft color palette with one accent color
+- Rounded corners
+- Beautiful typography
+- Hover animations
+- Smooth fade-in animations
+- Cards with shadows
+- Responsive layout for desktop, tablet, and mobile
+
+## Technical Requirements
+
+- Routing & Switching
+- Hardware Management
+- Wireless Networks
+- Firewalls & Threat Management
+
+Do NOT use:
+- Bootstrap
+- Tailwind CSS
+- React
+- Angular
+- jQuery
+- Any CSS or JavaScript framework
+- Any external UI library
+
+## Folder Structure
+
+portfolio/
+│── index.html
+│── style.css
+│── script.js
+│── images/
+│── assets/
+
+## Code Quality
+
+- Use semantic HTML
+- Organize CSS with comments for each section
+- Write clean, well-commented JavaScript
+- Separate HTML, CSS, and JavaScript into their own files
+- Use reusable CSS classes
+- Ensure accessibility and responsiveness
+- Production-ready code
+- Easy to customize
+
+## Output
+
+Generate the complete source code for:
+
+- index.html
+- style.css
+- script.js
+
+Create a fully responsive, modern, and professional website using HTML, CSS, and JavaScript. The website must be a complete, standalone project that can be opened directly in any modern web browser without requiring any additional setup, installation, frameworks or build tools
